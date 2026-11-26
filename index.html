@@ -150,6 +150,37 @@ summary{font-size:16px}details{padding:20px 0}summary::after{font-size:26px}
 .cta{padding:88px 0}
 }
 @media(max-width:480px){.play{width:64px;height:64px}.play svg{width:20px}.vsl small{bottom:12px;font-size:10px}}
+/* Ajuste tipográfico */
+h1{font-size:clamp(40px,5.8vw,72px);line-height:1.04;letter-spacing:-.045em}
+h1 .e{display:block}
+h2{font-size:clamp(30px,4vw,48px);line-height:1.12;letter-spacing:-.04em;text-wrap:balance}
+h2 .e{display:block}
+section{padding:104px 0}
+p{text-wrap:pretty}
+.lead{font-size:17px;line-height:1.7;text-wrap:balance}
+.hero .lead{max-width:500px;margin-top:24px}
+.two .mute,.note{font-size:16px;line-height:1.75}
+.card h3{font-size:21px}
+summary{font-size:18px}details p{font-size:15px;max-width:620px}
+.row>div{font-size:15px}
+.note{margin-inline:auto;text-align:center}
+.cta .lead{margin:20px auto 36px}
+.av i{background-size:cover!important;background-position:center!important}
+@media(max-width:820px){
+section{padding:68px 0}
+.cta{padding:80px 0}
+h1{font-size:clamp(30px,10vw,56px)}
+h2{font-size:clamp(26px,7.6vw,38px)}
+.lead,.hero .lead{font-size:15px}
+.hero .lead{max-width:330px}
+.two .mute,.note{font-size:15px}
+.card h3{font-size:19px}
+summary{font-size:15px}details p{font-size:14px}
+.row>div{font-size:13px}
+.av i:nth-child(n+4){display:block}
+.stat b{font-size:clamp(26px,8vw,44px)}
+}
+@media(max-width:400px){.proof{gap:8px;padding-right:11px;font-size:11px}.av i{width:22px;height:22px;margin-left:-10px;border-width:1.5px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.r,.fade{opacity:1!important;transform:none!important}}
 </style>
 </head>
@@ -159,74 +190,75 @@ summary{font-size:16px}details{padding:20px 0}summary::after{font-size:26px}
 <header class="hero">
 <div class="orb o1"></div><div class="orb o2"></div>
 <div class="wrap">
+<!-- Fotos de los círculos: usa <i style="background-image:url('foto1.jpg')"></i> -->
 <div class="proof fade"><div class="av"><i></i><i></i><i></i><i></i><i></i></div><span><strong>+5.000</strong> guiones virales escritos<span class="long"> para nuestros clientes</span></span></div>
 <h1 class="fade" style="animation-delay:.15s">Escribimos los guiones virales <span class="e">por ti</span></h1>
-<p class="lead fade" style="animation-delay:.35s;font-size:15px;max-width:560px">Guiones virales marca blanca que realmente consiguen resultados y puedes ofrecer como parte de tus servicios, sin que tengas que contratar ni formar un copywriter.</p>
+<p class="lead fade" style="animation-delay:.35s">Guiones marca blanca que consiguen resultados. Ofrécelos como tuyos, sin contratar ni formar un copywriter.</p>
 <div class="vsl fade" style="animation-delay:.55s" role="button" aria-label="Reproducir vídeo"><div class="play"><svg viewBox="0 0 24 24"><path d="M5 3l15 9-15 9z" fill="#0a0a0a"/></svg></div><small>Mira cómo funciona · 2 min</small></div>
-<div class="cta-row fade" style="animation-delay:.75s"><a class="btn cal" href="#">Agendar una llamada <span>→</span></a><p class="sub">15 minutos · Sin compromiso</p></div>
+<div class="cta-row fade" style="animation-delay:.75s"><a class="btn cal" href="#">Agendar llamada <span>→</span></a><p class="sub">15 minutos · Sin compromiso</p></div>
 </div>
 </header>
 
 <section class="gray"><div class="wrap two">
-<div class="r"><p class="eyebrow">El problema</p><h2>Vender contenido es fácil. <span class="e">Conseguir resultados, no.</span></h2></div>
+<div class="r"><p class="eyebrow">El problema</p><h2>Vender es fácil. <span class="e">Cumplir, no.</span></h2></div>
 <div class="r d1 mute">
-<p>Prometer resultados a un cliente es lo fácil. Lo difícil viene cuando hay que cumplirlos mes tras mes. <strong>Un guion flojo es un vídeo que nadie ve</strong>, un cliente que no renueva y más dolores de cabeza.</p>
-<p>Si te da miedo que tu equipo no pueda conseguir los resultados que vendes, o escalar gestionando un equipo creativo te parece demasiado complejo, puedes apoyarte en nuestro equipo: <strong>más de 1.000 millones de visualizaciones</strong> respaldan nuestra metodología.</p>
-<p>Y no tendrás que <strong>contratar ni formar copywriters</strong>, ni montar un equipo creativo. Nosotros ponemos las ideas y los guiones, tú te quedas con el mérito y el margen.</p>
+<p>Cada mes hay que demostrar resultados. <strong>Un guion flojo es un vídeo que nadie ve</strong> y un cliente que no renueva.</p>
+<p>Apóyate en nuestro equipo: <strong>más de 1.000 millones de visualizaciones</strong> respaldan nuestro método.</p>
+<p><strong>Sin contratar ni formar copywriters.</strong> Nosotros ponemos las ideas y los guiones; tú te quedas el mérito y el margen.</p>
 </div></div></section>
 
 <section><div class="wrap">
-<div class="r"><p class="eyebrow">El proceso</p><h2>Así de simple <span class="e">trabajamos contigo</span></h2></div>
+<div class="r"><p class="eyebrow">El proceso</p><h2>Trabajar juntos, <span class="e">así de simple</span></h2></div>
 <div class="steps">
-<div class="card r"><div class="n">01</div><h3>Brief de tu cliente</h3><p>Por cada cliente que tengas, rellenas un brief con datos sobre su negocio, la cantidad de guiones que necesitas y si en ese pack quiere enfocarse en promocionar alguna oferta o tratar algún tema en concreto.</p></div>
-<div class="card r d1"><div class="n">02</div><h3>Estudio y guiones</h3><p>Hacemos un estudio de mercado profundo para entender qué formatos y temas son virales en su sector. En base a ello y a la información que tenemos de tu cliente, redactamos guiones únicos, dinámicos y entretenidos. Incluimos tanto notas de grabación como de edición.</p></div>
-<div class="card r d2"><div class="n">03</div><h3>Revisión sin retrasos</h3><p>Revisáis los guiones junto a tu cliente y nos pasáis vuestro feedback en un formulario estandarizado. De esta forma, con una sola ronda de revisión y sin retrasos, dejamos los guiones listos para tu cliente.</p></div>
+<div class="card r"><div class="n">01</div><h3>Brief de tu cliente</h3><p>Un brief por cliente: su negocio, cuántos guiones necesitas y qué oferta o tema quiere destacar.</p></div>
+<div class="card r d1"><div class="n">02</div><h3>Estudio y guiones</h3><p>Investigamos qué funciona en su sector y escribimos guiones únicos y entretenidos, con notas de grabación y edición.</p></div>
+<div class="card r d2"><div class="n">03</div><h3>Revisión sin retrasos</h3><p>Los revisáis juntos y nos enviáis el feedback en un formulario. Una sola ronda y quedan listos.</p></div>
 </div></div></section>
 
 <section class="gray" style="padding-bottom:0"><div class="wrap">
-<div class="r"><p class="eyebrow">Resultados</p><h2>Guiones virales que <span class="e">realmente consiguen resultados</span></h2><p class="lead" style="margin-top:24px">Los números que respaldan lo que les venderás a tus clientes.</p></div>
+<div class="r"><p class="eyebrow">Resultados</p><h2>Guiones que <span class="e">consiguen resultados</span></h2><p class="lead" style="margin-top:20px">Las cifras que respaldan lo que vas a vender.</p></div>
 <div class="stats r">
-<div class="stat"><b data-c="1" data-p="+" data-s="B">+0B</b><span>Visualizaciones</span></div>
+<div class="stat"><b data-c="1000" data-p="+" data-s="M">+0M</b><span>Visualizaciones</span></div>
 <div class="stat"><b data-c="5000" data-p="+">0</b><span>Guiones<i class="long"> entregados</i></span></div>
 <div class="stat"><b data-c="350" data-p="+">0</b><span>Clientes<i class="long"> atendidos</i></span></div>
 <div class="stat"><b data-c="10" data-p="+" data-s="M">0</b><span>Seguidores<i class="long"> para clientes</i></span></div>
 </div></div>
-<div class="vids" style="padding-top:70px"><p class="t">Vídeos reales que hemos guionizado</p><div class="track" id="track"></div><div class="track rev" id="track2" style="margin-top:18px"></div></div>
+<div class="vids" style="padding-top:70px"><p class="t">Vídeos reales guionizados</p><div class="track" id="track"></div><div class="track rev" id="track2" style="margin-top:18px"></div></div>
 </section>
 
 <section class="dark"><div class="wrap">
-<div class="r"><p class="eyebrow">Compara</p><h2>Porque trabajar con nosotros <span class="e">en vez de contratar un copywriter</span></h2></div>
+<div class="r"><p class="eyebrow">Compara</p><h2>Por qué elegirnos <span class="e">frente a un copywriter</span></h2></div>
 <div class="tbl r">
 <div class="row h"><div></div><div>VIralInk</div><div>Copywriter</div></div>
 <div class="row"><div>Precio por guion</div><div class="big">20€</div><div class="big">20€</div></div>
-<div class="row"><div>Puesta en marcha</div><div>Un brief por cliente y listo. Sin formación.</div><div>Selección, formación y adaptación a cada marca.</div></div>
-<div class="row"><div>Formato de entrega</div><div>Siempre la misma estructura, clara y lista para grabar.</div><div>Cada persona entrega a su manera.</div></div>
-<div class="row"><div>Notas de rodaje y montaje</div><div>En cada guion: planos, ritmo, textos y cortes.</div><div>Hay que pedirlas o completarlas tú.</div></div>
-<div class="row"><div>Correcciones</div><div>Una ronda con formulario estandarizado, sin retrasos.</div><div>Idas y venidas sin límite claro.</div></div>
+<div class="row"><div>Puesta en marcha</div><div>Un brief y listo. Sin formación.</div><div>Selección y formación.</div></div>
+<div class="row"><div>Formato de entrega</div><div>Siempre igual, listo para grabar.</div><div>Cada persona a su manera.</div></div>
+<div class="row"><div>Notas de rodaje y montaje</div><div>Planos, ritmo, textos y cortes.</div><div>Hay que pedirlas o completarlas.</div></div>
+<div class="row"><div>Correcciones</div><div>Una ronda, sin retrasos.</div><div>Idas y venidas sin límite.</div></div>
 
-<div class="row"><div>Crecimiento</div><div>Más clientes sin más gestión: el volumen lo asumimos nosotros.</div><div>Más volumen implica más contrataciones y supervisión.</div></div>
+<div class="row"><div>Crecimiento</div><div>Más clientes sin más gestión.</div><div>Más contratación y supervisión.</div></div>
 </div>
-<p class="note r">Es <strong>lo mismo</strong> que suele cobrar un copywriter promedio, pero te saltas un proceso de selección, formación, supervisión, rotación y la falta de certeza de que traerá resultados. <strong>Tú te dedicas a vender, nosotros a entregar el servicio.</strong></p>
+<p class="note r"><strong>El mismo precio</strong>, sin seleccionar, formar ni supervisar a nadie. <strong>Tú vendes, nosotros entregamos.</strong></p>
 </div></section>
 
 <section><div class="wrap">
-<div class="r" style="margin-bottom:48px"><p class="eyebrow">Preguntas frecuentes</p><h2>Lo que todos <span class="e">nos preguntan</span></h2></div>
+<div class="r" style="margin-bottom:48px"><p class="eyebrow">Preguntas frecuentes</p><h2>Resolvemos <span class="e">tus dudas</span></h2></div>
 <div class="r">
-<details><summary>¿Qué significa que sea marca blanca?</summary><p>Que nosotros entregamos el servicio, pero sin que nuestra marca o empresa aparezca en ninguna parte. Los guiones llegan limpios y tú los presentas a tu cliente como tuyos. Tu cliente nunca sabrá que existimos.</p></details>
-<details><summary>¿Para quién es VIralInk?</summary><p>Para agencias de contenido viral, community managers, editores de vídeo, growth partners y cualquier profesional que ofrezca vídeos para Instagram y TikTok y quiera añadir los guiones a su servicio sin montar un equipo creativo.</p></details>
-<details><summary>¿Qué recibo exactamente en cada guion?</summary><p>Recibes el texto hablado completo, con gancho, desarrollo y cierre. Además, notas detalladas de grabación (planos, tono, ritmo) y de edición (cortes, textos en pantalla, música), para que quien grabe y edite lo tenga todo claro.</p></details>
-<details><summary>¿Cómo empiezo con un cliente nuevo?</summary><p>Rellenas un brief corto con los datos de su negocio, su público y su tono de voz. También nos cuentas qué quiere tratar ese mes o si quiere promocionar algo concreto. Con eso empezamos a investigar ideas y a escribir.</p></details>
-<details><summary>¿Cuánto tardáis en entregar?</summary><p>Lo acordamos en la llamada según el volumen que necesites. Trabajamos con entregas semanales o mensuales, para que siempre tengas guiones listos antes de que tu cliente los pida.</p></details>
-<details><summary>¿Y si a mi cliente no le convence un guion?</summary><p>Tenéis una ronda de revisión. Nos compartes el feedback de tu cliente y hacemos los ajustes necesarios hasta que quede conforme con los guiones.</p></details>
-<details><summary>¿Cuánto cuesta?</summary><p>El precio es de 20€ por guion. Es el precio de un copywriter freelance medio, pero sin la parte de buscar, formar y supervisar. Si tienes mucho volumen, lo hablamos en la llamada.</p></details>
-<details><summary>¿Qué pasa en la llamada?</summary><p>Dura unos 15 minutos. Nos cuentas cómo trabajas y qué servicios ofreces, te explicamos cómo encajamos y decidimos juntos si tiene sentido trabajar. Sin presión ni compromiso.</p></details>
+<details><summary>¿Qué significa marca blanca?</summary><p>Los guiones llegan sin nuestra marca. Los presentas como tuyos y tu cliente nunca sabrá que existimos.</p></details>
+<details><summary>¿Para quién es VIralInk?</summary><p>Para agencias, community managers, editores de vídeo, growth partners y cualquier profesional que ofrezca vídeos para Instagram y TikTok.</p></details>
+<details><summary>¿Qué incluye cada guion?</summary><p>El texto completo (gancho, desarrollo y cierre), con notas de grabación (planos, tono, ritmo) y de edición (cortes, textos, música).</p></details>
+<details><summary>¿Cómo empiezo con un cliente nuevo?</summary><p>Rellenas un brief corto: negocio, público, tono de voz y objetivos del mes. Con eso investigamos y escribimos.</p></details>
+<details><summary>¿Cuánto tardáis en entregar?</summary><p>Depende del volumen y lo acordamos en la llamada. Entregamos cada semana o cada mes, para que vayas siempre por delante.</p></details>
+<details><summary>¿Y si a mi cliente no le convence?</summary><p>Tenéis una ronda de revisión. Nos pasas su feedback y ajustamos hasta que quede conforme.</p></details>
+<details><summary>¿Cuánto cuesta?</summary><p>20€ por guion, como un copywriter freelance medio, pero sin buscar, formar ni supervisar. Si tienes mucho volumen, lo hablamos.</p></details>
+<details><summary>¿Qué pasa en la llamada?</summary><p>En unos 15 minutos nos cuentas cómo trabajas, te explicamos cómo encajamos y decidimos juntos. Sin compromiso.</p></details>
 </div></div></section>
 
 <section class="dark cta"><div class="wrap r">
 <p class="eyebrow" style="justify-content:center">Siguiente paso</p>
-<h2>Deja de preocuparte por fin por la entrega, <span class="e">y simplemente céntrate en facturar más</span></h2>
-<p class="lead" style="font-size:15px;max-width:520px">Agenda una llamada totalmente gratis y te contamos qué es lo que podemos hacer por ti. Sin compromiso.</p>
-<a class="btn w cal" href="#">Agendar una llamada <span>→</span></a>
+<h2>Olvídate de la entrega. <span class="e">Céntrate en facturar.</span></h2>
+<p class="lead">Agenda una llamada gratis y descubre cómo podemos ayudarte.</p>
+<a class="btn w cal" href="#">Agendar llamada <span>→</span></a>
 </div></section>
 
 <footer><div class="wrap"><a class="logo" href="#">VIRALINK<sup>®</sup></a>© 2026 VIralInk. Todos los derechos reservados.</div></footer>
