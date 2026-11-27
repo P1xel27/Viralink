@@ -81,7 +81,7 @@ nav .wrap{display:flex;justify-content:space-between;align-items:center;height:6
 .stat span{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--g3);display:block;margin-top:14px}
 .vids{padding:0 0 120px;overflow:hidden}
 .vids .t{text-align:center;font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--g3);margin-bottom:36px}
-.track{display:flex;gap:18px;width:max-content;animation:m 50s linear infinite}
+.track{display:flex;gap:18px;padding-right:18px;width:max-content;animation:m 100s linear infinite}
 .track.rev{animation-direction:reverse}
 .vids:hover .track{animation-play-state:paused}
 @keyframes m{to{transform:translateX(-50%)}}
@@ -89,9 +89,9 @@ nav .wrap{display:flex;justify-content:space-between;align-items:center;height:6
 .vid:nth-child(3n){background:linear-gradient(160deg,#9a9a9a,#2a2a2a)}
 .vid:nth-child(3n+1){background:linear-gradient(160deg,#6a6a6a,#111)}
 .vid:hover{transform:scale(1.05)}
-.vid .p{width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center}
-.vid .p svg{width:14px;margin-left:3px}
-.vid em{position:absolute;bottom:14px;left:14px;color:#fff;font-size:13px;font-weight:700}
+.vid img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vid::after{content:"";position:absolute;inset:60% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+.vid em{position:absolute;bottom:14px;left:14px;z-index:1;color:#fff;font-size:13px;font-weight:700;text-shadow:0 1px 4px rgba(0,0,0,.6)}
 .tbl{margin-top:56px;border:1px solid #2a2a2a;border-radius:22px;overflow:hidden}
 .row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1fr);border-bottom:1px solid #2a2a2a;transition:.3s}
 .row:last-child{border:0}
@@ -269,9 +269,10 @@ var CALENDAR_URL="#"; // Pega aquí tu enlace de Calendly / Cal.com
 document.querySelectorAll(".cal").forEach(function(a){a.href=CALENDAR_URL;if(CALENDAR_URL!=="#")a.target="_blank"});
 var nav=document.getElementById("nav");
 addEventListener("scroll",function(){nav.classList.toggle("s",scrollY>10)},{passive:true});
-var h="",i,v=["2,4M","850K","1,2M","3,1M","620K","1,8M","940K","2,7M"];
-for(i=0;i<16;i++)h+='<div class="vid"><div class="p"><svg viewBox="0 0 24 24"><path d="M5 3l15 9-15 9z" fill="#0a0a0a"/></svg></div><em>'+v[i%8]+' vistas</em></div>';
-document.getElementById("track").innerHTML=h;var parts=h.split('<div class="vid">').slice(1);document.getElementById("track2").innerHTML=parts.slice(5).concat(parts.slice(0,5)).map(function(p){return '<div class="vid">'+p}).join("");
+// Carrusel: portadas reels/01.jpg a 16.jpg (8 por fila) y sus visualizaciones, en el mismo orden
+var V=["8,7M","319K","1,5M","447K","1,7M","160K","948K","456K","4,5M","161K","1,1M","893K","480K","872K","763K","182K"];
+function fila(ini){var h="",i,n;for(i=ini;i<ini+8;i++){n=(i<9?"0":"")+(i+1);h+='<div class="vid"><img src="reels/'+n+'.jpg" alt="" decoding="async"><em>'+V[i]+' vistas</em></div>'}return h+h+h+h}
+document.getElementById("track").innerHTML=fila(0);document.getElementById("track2").innerHTML=fila(8);
 function fmt(n){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,".")}
 function count(el){var t=+el.dataset.c,p=el.dataset.p||"",s=el.dataset.s||"",st=null;
  function f(ts){st=st||ts;var k=Math.min((ts-st)/1600,1),e=1-Math.pow(1-k,3);el.textContent=p+fmt(Math.round(t*e))+s;if(k<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
